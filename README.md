@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 &nbsp;Student at **Borg El Arab Technological University (BATR)** — **Health Information Technology (Health IT)** Department
+- 🎓 &nbsp;Student at **Borg El Arab Technological University (BATU)** — **Health Information Technology (Health IT)** Department
 - 📱 &nbsp;Building cross-platform apps & HealthTech systems with **Flutter**, **Dart**, and **Supabase**
 - 💻 &nbsp;Experienced in **Python**, **Java**, and **Web Development** (HTML, CSS, JavaScript)
 - 📊 &nbsp;Passionate about **Data Analysis**, **Machine Learning**, and **Database Management** (PostgreSQL, MySQL, SQLite)
