@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+Abdulrahman+Hany+👋;Health+IT+Student+%40+BATR+University;Python+%7C+Java+%7C+Data+Analysis" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Abdulrahman+Hany+%F0%9F%91%8B;Health+IT+Student+%40+BATR+University;Flutter+%7C+Supabase+%7C+Python+%7C+Java" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -10,11 +10,12 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 &nbsp;I'm a student at **Borg El Arab Technological University (BATR)** — Health Information Technology Department
-- 💻 &nbsp;I'm currently learning **Java** & **Python** programming
-- 📊 &nbsp;Passionate about **Data Analysis** & **Database Management**
-- 🛠️ &nbsp;Proficient in **Microsoft Office** Suite
-- 🌱 &nbsp;Always eager to learn and grow in the **Health IT** field
+- 🎓 &nbsp;Student at **Borg El Arab Technological University (BATR)** — **Health Information Technology (Health IT)** Department
+- 📱 &nbsp;Building cross-platform apps & HealthTech systems with **Flutter**, **Dart**, and **Supabase**
+- 💻 &nbsp;Experienced in **Python**, **Java**, and **Web Development** (HTML, CSS, JavaScript)
+- 📊 &nbsp;Passionate about **Data Analysis**, **Machine Learning**, and **Database Management** (PostgreSQL, MySQL, SQLite)
+- 🛠️ &nbsp;Proficient in **Microsoft Office** Suite (especially **Excel**)
+- 🌱 &nbsp;Always eager to build practical, real-world solutions in the **Health IT** field
 - 📫 &nbsp;Reach me at **abdalrhmanhany613@gmail.com**
 
 ---
@@ -25,9 +26,21 @@
   <tr>
     <td align="center" width="96">
       <a href="#tech">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" />
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" width="48" height="48" alt="Flutter" />
       </a>
-      <br>Java
+      <br>Flutter
+    </td>
+    <td align="center" width="96">
+      <a href="#tech">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" width="48" height="48" alt="Dart" />
+      </a>
+      <br>Dart
+    </td>
+    <td align="center" width="96">
+      <a href="#tech">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="48" height="48" alt="Supabase" />
+      </a>
+      <br>Supabase
     </td>
     <td align="center" width="96">
       <a href="#tech">
@@ -37,9 +50,41 @@
     </td>
     <td align="center" width="96">
       <a href="#tech">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" />
+      </a>
+      <br>Java
+    </td>
+    <td align="center" width="96">
+      <a href="#tech">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" />
+      </a>
+      <br>PostgreSQL
+    </td>
+    <td align="center" width="96">
+      <a href="#tech">
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" height="48" alt="MySQL" />
       </a>
       <br>MySQL
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="96">
+      <a href="#tech">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+      </a>
+      <br>HTML5
+    </td>
+    <td align="center" width="96">
+      <a href="#tech">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="48" height="48" alt="CSS3" />
+      </a>
+      <br>CSS3
+    </td>
+    <td align="center" width="96">
+      <a href="#tech">
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" />
+      </a>
+      <br>JavaScript
     </td>
     <td align="center" width="96">
       <a href="#tech">
@@ -49,9 +94,9 @@
     </td>
     <td align="center" width="96">
       <a href="#tech">
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" />
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="48" height="48" alt="Git" />
       </a>
-      <br>VS Code
+      <br>Git
     </td>
     <td align="center" width="96">
       <a href="#tech">
@@ -70,6 +115,14 @@
 
 ---
 
+### 🏥 Featured Projects
+
+- **[Intelligent Hospital Appointment System](https://github.com/abdalrhmanhany613-hue/hospital-system)** — Full-stack Health IT platform featuring a **Flutter** mobile app, an RTL web portal, a **Supabase** cloud backend (PostgreSQL, Row Level Security, Realtime updates), and an AI Medical Chatbot Edge Function.
+- **Smart Clinic App (`عيادتي الذكية`)** — Cross-platform patient booking app & real-time doctor dashboard built with **Flutter** and **Supabase**.
+- **Data Analysis & Machine Learning** — Predictive modeling experiments (such as Car Price Prediction) and data analysis workflows using **Python** and **Kaggle**.
+
+---
+
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -83,9 +136,9 @@
 
 ```text
 📚 Health Information Technology   ████████████░░░   Studying
-☕ Java Programming                 ███████░░░░░░░░   Learning
-🐍 Python & Data Analysis          ████████░░░░░░░   Learning
-🗄️  Database Management             ██████░░░░░░░░░   Learning
+📱 Flutter & Supabase (HealthTech) ███████████░░░░   Building
+🐍 Python, Data Analysis & ML      █████████░░░░░░   Practicing
+☕ Java & Database Systems         ████████░░░░░░░   Learning
 ```
 
 ---
